@@ -1,0 +1,43 @@
+{
+  "name": "Reprise",
+  "identifier": "com.matiasalm.reprise.source",
+  "subtitle": "Cliente iOS de Navidrome Connect",
+  "description": "Fuente de Reprise, el cliente iOS de Navidrome Connect.",
+  "tintColor": "#F35E1E",
+  "iconURL": "https://matias-alm.github.io/reprise-source/icon.png",
+  "website": "https://matias-alm.github.io/reprise-source/",
+  "apps": [
+    {
+      "name": "Reprise",
+      "bundleIdentifier": "com.matiasalm.reprise",
+      "developerName": "Matías",
+      "subtitle": "Reproductor para Navidrome Connect",
+      "localizedDescription": "Reproductor de música para tu servidor Navidrome, con control remoto entre dispositivos a través del hub.",
+      "iconURL": "https://matias-alm.github.io/reprise-source/icon.png",
+      "tintColor": "#F35E1E",
+      "category": "entertainment",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Reprise needs to access your camera to take pictures for playlist artworks",
+          "NSLocalNetworkUsageDescription": "Reprise needs access to your local network to connect to your Navidrome or Subsonic server.",
+          "NSPhotoLibraryUsageDescription": "Reprise needs to access your library to upload pictures for playlists",
+          "NSSiriUsageDescription": "Allow Siri to search your Reprise library and control music playback."
+        }
+      },
+      "versions": [
+        {
+          "version": "26.11.3",
+          "buildVersion": "41",
+          "date": "2026-12-13",
+          "localizedDescription": "Portada animada por streaming, página del álbum estilo Apple Music, volumen remoto en vivo.",
+          "downloadURL": "https://github.com/Matias-AlM/reprise-source/releases/download/v0.0.20/minidisc-0.0.20.ipa",
+          "size": 15435074,
+          "sha256": "9c606fc2dd27e6999463b04339d5cfeee9c4cd17c885f9d01e6659fec90c4c34",
+          "minOSVersion": "26.1"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
