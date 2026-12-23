@@ -27,6 +27,16 @@
       },
       "versions": [
         {
+          "version": "0.0.24",
+          "buildVersion": "444",
+          "date": "2026-12-23",
+          "localizedDescription": "Novedades\n• Siri pide al hub mixes, radios, This Is y géneros: «Pon un mix en Reprise», «Pon la radio de X en Reprise», «Pon This Is X en Reprise». Sin conexión recurre a tus descargas.\n• Inicio estrena el estante «Hecho para ti» con tus Daily Mix.\n• La ficha de artista tiene la tarjeta «Mix de X».\n• La «Mezcla instantánea» de canciones y álbumes abre el mix del hub.\n• Puedes guardar mixes y colecciones en tu biblioteca (⊕/✓). Salen en el estante «Guardadas en tu biblioteca» de Inicio y en Biblioteca → Playlists.",
+          "downloadURL": "https://github.com/Matias-AlM/reprise-source/releases/download/v0.0.24/minidisc-0.0.24.ipa",
+          "size": 19638101,
+          "sha256": "868fdd1500c6b7c06a4f9ab97f6cb916769677ea96fc6bd4a724b4ee424f79f3",
+          "minOSVersion": "26.1"
+        },
+        {
           "version": "0.0.23",
           "buildVersion": "437",
           "date": "2026-12-23",
