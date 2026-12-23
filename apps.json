@@ -27,6 +27,16 @@
       },
       "versions": [
         {
+          "version": "0.0.29",
+          "buildVersion": "480",
+          "date": "2026-12-24",
+          "localizedDescription": "Arreglos\n• «Reproduciendo desde» ya abre el This Is y las colecciones del hub, en vez de dar siempre «el streaming no responde».\n• Cuando el streaming del hub está en pausa, la app avisa con un «prueba otra vez en N min» en lugar de saltar canciones o quedarse esperando.\n• Los errores al abrir un mix dicen su causa real (hub sin respuesta, streaming en pausa, respuesta inesperada…).\n• Una colección del hub sin estado se abre como lista.\n• El ▶ de la ficha de álbum dice «Reproduciendo desde» el álbum.\n\nNovedades\n• La tarjeta Mix de la ficha del artista usa la portada del mix.\n• Descubrir incluye los mixes del hub.\n• Inicio muestra lo reciente que decide el hub.",
+          "downloadURL": "https://github.com/Matias-AlM/reprise-source/releases/download/v0.0.29/minidisc-0.0.29.ipa",
+          "size": 19847780,
+          "sha256": "46001c1d15d992be2c1e08408c3389495da55ff5d29911ffb099b2f2d0d8d6e7",
+          "minOSVersion": "26.1"
+        },
+        {
           "version": "0.0.28",
           "buildVersion": "473",
           "date": "2026-12-23",
