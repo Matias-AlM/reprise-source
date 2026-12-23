@@ -27,6 +27,16 @@
       },
       "versions": [
         {
+          "version": "0.0.26",
+          "buildVersion": "452",
+          "date": "2026-12-23",
+          "localizedDescription": "Novedades\n• Buscar ahora también encuentra música de streaming, la que no está en tu biblioteca: canciones, artistas y álbumes, en la sección «No está en tu biblioteca», debajo de lo de tu biblioteca.\n• Las canciones de streaming suenan al tocarlas. El álbum de streaming abre la ficha de su artista.\n• «This is …» sale en la misma búsqueda (por ejemplo, «this is daft punk»).\n• Buscar usa el motor único del hub: una sola petición para biblioteca y streaming, con los resultados en el orden del hub. Sin conexión, o con «Descargado», se sigue buscando en lo local.\n• Si tu hub no tiene la búsqueda unificada, Buscar queda como siempre.\n\nArreglos\n• Las canciones de streaming muestran su carátula en el reproductor, el mini reproductor y la pantalla de bloqueo (antes salía vacía).",
+          "downloadURL": "https://github.com/Matias-AlM/reprise-source/releases/download/v0.0.26/minidisc-0.0.26.ipa",
+          "size": 19717695,
+          "sha256": "56d9160fdb420cfa972018ca757fcb42645a8aa75bef60f702545e310e263989",
+          "minOSVersion": "26.1"
+        },
+        {
           "version": "0.0.25",
           "buildVersion": "447",
           "date": "2026-12-23",
