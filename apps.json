@@ -27,6 +27,16 @@
       },
       "versions": [
         {
+          "version": "0.0.25",
+          "buildVersion": "447",
+          "date": "2026-12-23",
+          "localizedDescription": "Arreglos\n• Las canciones de streaming (las que no están en tu biblioteca) ya suenan en el iPhone: antes salía «This song is no longer available on the server» y la app saltaba a la siguiente.\n• Afecta a «Hecho para ti» y «Mix de X», Descubrir, Para ti, This Is, la ficha de artista y Siri. Ahora se reproducen por el enlace firmado que da el hub.",
+          "downloadURL": "https://github.com/Matias-AlM/reprise-source/releases/download/v0.0.25/minidisc-0.0.25.ipa",
+          "size": 19642707,
+          "sha256": "f184d8a3cfc01b40f5d11d03363e87a33d33a294d304cc77bfc360ab5ffe941e",
+          "minOSVersion": "26.1"
+        },
+        {
           "version": "0.0.24",
           "buildVersion": "444",
           "date": "2026-12-23",
