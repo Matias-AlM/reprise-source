@@ -27,6 +27,16 @@
       },
       "versions": [
         {
+          "version": "0.0.23",
+          "buildVersion": "437",
+          "date": "2026-12-23",
+          "localizedDescription": "Novedades\n• Descubrir viene ahora del hub, con la misma lógica y los mismos textos que la web: filas por tipo, chips de género y aviso cuando la cuenta es nueva.\n• Las colecciones generadas se abren en una pantalla propia y se pueden reproducir. Smart Shuffle y Radio siguen en Descubrir.\n• Inicio estrena los estantes «Para ti» y «Mixes».\n\nCambios\n• Descubrir ya no tiene Fresh Releases, Stations ni Moods nativos (ni su sección en Ajustes), y Wrapped sale de Descubrir.\n\nArreglos\n• Las playlists viejas del script ya no salen en Inicio ni en Biblioteca → Playlists.",
+          "downloadURL": "https://github.com/Matias-AlM/reprise-source/releases/download/v0.0.23/minidisc-0.0.23.ipa",
+          "size": 19445110,
+          "sha256": "1229b814ccf719c4ea949a34746ce246173dfef59a9eb77d21ac16824ab21ad8",
+          "minOSVersion": "26.1"
+        },
+        {
           "version": "0.0.22",
           "buildVersion": "435",
           "date": "2026-12-23",
