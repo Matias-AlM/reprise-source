@@ -20,12 +20,22 @@
         "entitlements": [],
         "privacy": {
           "NSCameraUsageDescription": "Reprise needs to access your camera to take pictures for playlist artworks",
-          "NSLocalNetworkUsageDescription": "Reprise needs access to your local network to connect to your Navidrome or Subsonic server.",
+          "NSLocalNetworkUsageDescription": "Reprise needs access to your local network to connect to your Navidrome or Subsonic server and to find Google Cast speakers and TVs.",
           "NSPhotoLibraryUsageDescription": "Reprise needs to access your library to upload pictures for playlists",
           "NSSiriUsageDescription": "Allow Siri to search your Reprise library and control music playback."
         }
       },
       "versions": [
+        {
+          "version": "0.0.22",
+          "buildVersion": "435",
+          "date": "2026-12-23",
+          "localizedDescription": "Novedades\n• Modo coche nuevo: sirve solo para elegir música, sin reproductor, con «Salir» a la derecha de la barra superior y animaciones como en Apple Music y CarPlay.\n• La cola del modo coche es permanente y tiene repetir, aleatorio e infinito (∞).\n• Google Cast: la música suena en tu Chromecast o altavoz con Cast desde «Reproducir en…», con volumen, aleatorio, mezclas, ∞, radio y canciones del iPhone.\n• Siri y Atajos: di «Pon X en Reprise» (App Intents, sin permisos especiales).\n• Modo claro: la app sigue el aspecto claro u oscuro del sistema.\n• Hi-Res, ALAC en m4a y kbps también en las canciones locales; la mini barra ya no muestra la etiqueta Lossless/Hi-Res.\n\nArreglos\n• Pantalla de bloqueo en remoto más fiable: las órdenes al hub van en segundo plano y reconectan si la app dormía.\n• Tras un corte de Bluetooth o AirPlay, la música se reanuda sola al volver la salida (no tras una pausa normal).\n• El audio de fondo se apaga 30 s después de pausar el remoto fuera de la app.\n• El modo coche solo oscurece su propia capa, así que al salir la app vuelve a verse en claro.\n• El campo de búsqueda ya no aparece en Inicio: solo está en la pestaña Buscar, y la lupa de Inicio la abre.",
+          "downloadURL": "https://github.com/Matias-AlM/reprise-source/releases/download/v0.0.22/minidisc-0.0.22.ipa",
+          "size": 19857729,
+          "sha256": "9139fde5d824f6f973897f77cd6851f42fd558ea8da411a5f29f2c05250945fa",
+          "minOSVersion": "26.1"
+        },
         {
           "version": "0.0.21",
           "buildVersion": "425",
