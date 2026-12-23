@@ -27,6 +27,16 @@
       },
       "versions": [
         {
+          "version": "0.0.27",
+          "buildVersion": "459",
+          "date": "2026-12-23",
+          "localizedDescription": "Novedades\n• Una canción de streaming (por ejemplo, de un Daily Mix) ahora suena en un altavoz del hub.\n• Siri: «Pon This Is en Reprise» (Siri pregunta de qué artista) y «Pon mi Daily Mix» (del 1 al 6).\n• Buscar el nombre de un artista (por ejemplo, «jason derulo») muestra su «This Is», sin escribir «this is».\n• La ficha del artista enseña «This Is» y «Mix de» arriba; antes no salían.\n• Los álbumes de streaming de la ficha del artista se abren, con sus pistas, y un álbum de «No está en tu biblioteca» abre su propia ficha.\n• «Reproduciendo desde» abre los mixes, las colecciones del hub y los «This Is».\n\nArreglos\n• La portada animada sale sola al cambiar de canción en una cola del hub, sin reiniciar la app.",
+          "downloadURL": "https://github.com/Matias-AlM/reprise-source/releases/download/v0.0.27/minidisc-0.0.27.ipa",
+          "size": 19780095,
+          "sha256": "7273376e93290d548e2edfc0c0e2a638de592c03bb9b5f4278ab5ce2f57f5426",
+          "minOSVersion": "26.1"
+        },
+        {
           "version": "0.0.26",
           "buildVersion": "452",
           "date": "2026-12-23",
