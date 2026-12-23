@@ -27,6 +27,16 @@
       },
       "versions": [
         {
+          "version": "0.0.28",
+          "buildVersion": "473",
+          "date": "2026-12-23",
+          "localizedDescription": "Arreglos\n• Las canciones de streaming de un mix o de una cola mezclada ya no se saltan todas seguidas en el iPhone: suenan enteras y pasan a la siguiente.\n• La canción que suena aparece marcada en los mixes, las colecciones del hub, los «This Is» y las fichas.\n• La ficha de artista del hub conserva la posición al volver de un álbum.\n\nNovedades\n• Buscar saca el «This Is» del artista del mismo buscador que el resto de resultados (`/v1/search`), sin una petición aparte.\n• Al reproducir un mix del hub, la app le manda el id del mix, para que el hub sepa de qué mix viene.",
+          "downloadURL": "https://github.com/Matias-AlM/reprise-source/releases/download/v0.0.28/minidisc-0.0.28.ipa",
+          "size": 19793870,
+          "sha256": "1c8efaf91c93fca9d92ef67c28a933b8d7479955d1c5c546a53163cedcaf87ab",
+          "minOSVersion": "26.1"
+        },
+        {
           "version": "0.0.27",
           "buildVersion": "459",
           "date": "2026-12-23",
