@@ -27,6 +27,16 @@
       },
       "versions": [
         {
+          "version": "0.0.32",
+          "buildVersion": "514",
+          "date": "2026-12-24",
+          "localizedDescription": "Novedades\n• Inicio y Descubrir, al estilo Spotify: lo reciente arriba, radios, «Vuelve a escuchar» y «Buscar más música», con las recomendaciones del hub.\n• La portada animada también sale en los álbumes de streaming, y aparece sola al terminar de bajarse (y cambia sola al pasar de canción).\n• Ajustes → administración de Lidarr de todas las cuentas (solo para administradores).\n• El botón ⊕/✓ de guardar sale siempre en mixes, colecciones y This Is, y This Is tiene botón «Aleatorio».\n\nArreglos\n• La barra flotante ya no deja ver las filas de This Is y de los mixes a través.\n• La barra de pestañas minimizada se expande primero al abrir un resultado de Buscar, en vez de quedarse plegada.\n• Arreglo del test de UI de la búsqueda (interno, sin cambios visibles).\n\nQuitado\n• Se van las playlists de estado de ánimo (mood playlists) y la integración con AudioMuse: las playlists las genera el hub. También el atajo de Siri «Play a Mood».",
+          "downloadURL": "https://github.com/Matias-AlM/reprise-source/releases/download/v0.0.32/minidisc-0.0.32.ipa",
+          "size": 19900822,
+          "sha256": "5e1518d27884fba03a78f93f4b6fedaf02403cf3d68bcf3a04b08482cb63b654",
+          "minOSVersion": "26.1"
+        },
+        {
           "version": "0.0.30",
           "buildVersion": "496",
           "date": "2026-12-24",
