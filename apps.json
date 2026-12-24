@@ -27,6 +27,16 @@
       },
       "versions": [
         {
+          "version": "0.0.33",
+          "buildVersion": "538",
+          "date": "2026-12-24",
+          "localizedDescription": "Novedades\n• La ficha de un álbum de streaming iguala a la de Navidrome: fondo del color de la portada, título en la barra al hacer scroll y botón ⊕/✓ de guardar.\n• Los vídeos de portada animada que no usas en 14 días se borran solos y se vuelven a descargar cuando hacen falta.\n\nArreglos\n• Los botones de volumen y los controles de la pantalla de bloqueo ya no se descontrolan cuando reproduces en un dispositivo remoto.\n• Las pantallas y portadas del hub ya no se reinician al volver atrás ni al reconectar.\n• El artista y el álbum de una canción de streaming abren su ficha del hub.",
+          "downloadURL": "https://github.com/Matias-AlM/reprise-source/releases/download/v0.0.33/minidisc-0.0.33.ipa",
+          "size": 20064945,
+          "sha256": "7b6df794511837ac37134a29a1b1c8e46f81d1110f2a2d339d3202f3b3db4030",
+          "minOSVersion": "26.1"
+        },
+        {
           "version": "0.0.32",
           "buildVersion": "514",
           "date": "2026-12-24",
