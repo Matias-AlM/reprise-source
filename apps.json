@@ -27,6 +27,16 @@
       },
       "versions": [
         {
+          "version": "0.0.30",
+          "buildVersion": "496",
+          "date": "2026-12-24",
+          "localizedDescription": "Arreglos\n• Descubrir vuelve a mostrar los mixes y las recomendaciones, con estados de carga y de error que dicen por qué no hay filas.\n• El minirreproductor ya no se queda solapado sobre la barra de pestañas y se puede tocar para volver a abrirlo tras cerrar el reproductor rápido.\n• El minirreproductor ya no enseña la calidad de audio (sigue en el reproductor grande).\n• El audio de streaming respeta las pausas del hub (`Retry-After`): avisa con «prueba otra vez en N min» y no salta a la siguiente si una canción acaba sin sonar.\n\nNovedades\n• Botón «Mix» en las fichas de álbum del hub y de la biblioteca.\n\nInterno\n• Fixtures del protocolo sincronizados con el hub 1.48 y limpieza del observador del reproductor remoto.",
+          "downloadURL": "https://github.com/Matias-AlM/reprise-source/releases/download/v0.0.30/minidisc-0.0.30.ipa",
+          "size": 19865835,
+          "sha256": "924aeb1aa335b13319a84a963900f04d4c4a9bfc50e066ed6b5af7344ee8057f",
+          "minOSVersion": "26.1"
+        },
+        {
           "version": "0.0.29",
           "buildVersion": "480",
           "date": "2026-12-24",
