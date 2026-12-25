@@ -2,7 +2,7 @@
   "name": "Reprise (con reloj, pruebas)",
   "identifier": "com.matiasalm.reprise.source.reloj",
   "subtitle": "Solo pruebas: Reprise con app de Apple Watch",
-  "description": "Fuente de PRUEBAS de Reprise con la app de Apple Watch: interfaz al estilo de Spotify (PR #456/#458), con lo anterior (PR #450/#453/#454/#455). Para volver a la versión normal, quita esta fuente e instala la IPA de la fuente principal.",
+  "description": "Fuente de PRUEBAS de Reprise con la app de Apple Watch: interfaz al estilo de Spotify (PR #456/#458) y complicación con el icono de la app (PR #459), con lo anterior (PR #450/#453/#454/#455). Para volver a la versión normal, quita esta fuente e instala la IPA de la fuente principal.",
   "tintColor": "#F35E1E",
   "iconURL": "https://matias-alm.github.io/reprise-source/icon.png",
   "website": "https://matias-alm.github.io/reprise-source/",
@@ -27,13 +27,13 @@
       },
       "versions": [
         {
-          "version": "0.0.34.2",
-          "buildVersion": "543",
+          "version": "0.0.34.3",
+          "buildVersion": "544",
           "date": "2026-12-25",
-          "localizedDescription": "SOLO PRUEBAS. App del reloj rehecha al estilo de Spotify: páginas horizontales Inicio | Reproduciendo | Biblioteca, portada a pantalla completa (sin la barra negra), Connect y cola con aleatorio/repetir, pantalla siempre activa, Inicio y Biblioteca con miniaturas, detalle de colección con ▶, búsqueda con recientes y menú al tocar el título (ir al álbum/artista, añadir a playlist). PR #456 y #458 (c82e1e3). Basada en la 0.0.33.",
-          "downloadURL": "https://github.com/Matias-AlM/reprise-source/releases/download/reloj-dev-c82e1e3/reprise-0.0.34.2-reloj-dev-c82e1e3.ipa",
-          "size": 22441637,
-          "sha256": "f901df1102aba2ad97425a1146109f557222945d7274077ff3b1bf857450effd",
+          "localizedDescription": "SOLO PRUEBAS. Todo lo de la 0.0.34.2 (app del reloj rehecha al estilo de Spotify: páginas Inicio | Reproduciendo | Biblioteca, portada a pantalla completa, Connect, cola, colecciones, búsqueda y menú) y además la complicación con el icono de la app, como la de Spotify (PR #459, 2669308). Basada en la 0.0.33.",
+          "downloadURL": "https://github.com/Matias-AlM/reprise-source/releases/download/reloj-dev-2669308/reprise-0.0.34.3-reloj-dev-2669308.ipa",
+          "size": 22500130,
+          "sha256": "b4838c3924ea9a1bc46ec2e64430eb3cae62a8cc7fe480bd1f11cb5ca3b7049a",
           "minOSVersion": "26.1"
         }
       ]
