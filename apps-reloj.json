@@ -2,7 +2,7 @@
   "name": "Reprise (con reloj, pruebas)",
   "identifier": "com.matiasalm.reprise.source.reloj",
   "subtitle": "Solo pruebas: Reprise con app de Apple Watch",
-  "description": "Fuente de PRUEBAS de Reprise con la app de Apple Watch (funciones, interfaz y complicación, PR #450/#453/#454). Para volver a la versión normal, quita esta fuente e instala la IPA de la fuente principal.",
+  "description": "Fuente de PRUEBAS de Reprise con la app de Apple Watch (funciones, interfaz y complicación, PR #450/#453/#454, y el arreglo del crash al abrir, PR #455). Para volver a la versión normal, quita esta fuente e instala la IPA de la fuente principal.",
   "tintColor": "#F35E1E",
   "iconURL": "https://matias-alm.github.io/reprise-source/icon.png",
   "website": "https://matias-alm.github.io/reprise-source/",
@@ -27,13 +27,13 @@
       },
       "versions": [
         {
-          "version": "0.0.34",
-          "buildVersion": "541",
+          "version": "0.0.34.1",
+          "buildVersion": "542",
           "date": "2026-12-25",
-          "localizedDescription": "SOLO PRUEBAS. Reprise con app de Apple Watch (main b31032b): ♥, «A continuación», «Reproducir en…», biblioteca, interfaz estilo Spotify y complicación (acceso directo en la esfera y el Smart Stack). Basada en la 0.0.33.",
-          "downloadURL": "https://github.com/Matias-AlM/reprise-source/releases/download/reloj-dev-b31032b/reprise-0.0.34-reloj-dev-b31032b.ipa",
-          "size": 22093490,
-          "sha256": "d6986c8ceb07b46096d2766dcd181d062d19e0c8fbf4a28a60c3b007a8be11d2",
+          "localizedDescription": "SOLO PRUEBAS. Arregla el crash al abrir la app del reloj de la 0.0.34 (541), PR #455 (0fdd929). Incluye ♥, «A continuación», «Reproducir en…», biblioteca, interfaz estilo Spotify y complicación. Basada en la 0.0.33.",
+          "downloadURL": "https://github.com/Matias-AlM/reprise-source/releases/download/reloj-dev-0fdd929/reprise-0.0.34.1-reloj-dev-0fdd929.ipa",
+          "size": 22091221,
+          "sha256": "ec5daf06326d07458c586c01502c91d63e7220f4f59fcb4c4ae986233eabaa64",
           "minOSVersion": "26.1"
         }
       ]
