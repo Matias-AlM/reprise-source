@@ -27,13 +27,13 @@
       },
       "versions": [
         {
-          "version": "0.0.35.1",
-          "buildVersion": "567",
+          "version": "0.0.35.2",
+          "buildVersion": "568",
           "date": "2026-12-25",
-          "localizedDescription": "SOLO PRUEBAS. Todo lo de la 0.0.35 y además vincular el reloj con el hub: en el iPhone, Ajustes → Navidrome Connect → «Vincular un reloj» (escribe el código que enseña el reloj, lista y revoca relojes); en el reloj, Biblioteca → Hub (código grande, token propio guardado en el reloj, desvincular) e Inicio leído del hub directamente (PR #461 y #462, 4398dd1).",
-          "downloadURL": "https://github.com/Matias-AlM/reprise-source/releases/download/reloj-dev-4398dd1/reprise-0.0.35.1-reloj-dev-4398dd1.ipa",
-          "size": 22843804,
-          "sha256": "83c21e8fe5b50564c0bf6f240094a151f5e3e1407c0ae6b4faf5994405bf1b40",
+          "localizedDescription": "SOLO PRUEBAS. Todo lo de la 0.0.35.1 (reloj vinculado con el hub) y además el reproductor propio del reloj: en Reproduciendo, botón de salida → «Apple Watch» y la música suena en el reloj con auriculares o altavoz Bluetooth, sin el iPhone. El detalle de álbum, playlist, «Tus me gusta» y mixes se lee del hub; las canciones de streaming aún no suenan en el reloj (PR #463 y #464, 4c929f5).",
+          "downloadURL": "https://github.com/Matias-AlM/reprise-source/releases/download/reloj-dev-4c929f5/reprise-0.0.35.2-reloj-dev-4c929f5.ipa",
+          "size": 23267040,
+          "sha256": "8e0c3031af481c224f230056c38696a97a901ef699034d61418e06a4c0ac338a",
           "minOSVersion": "26.1"
         }
       ]
