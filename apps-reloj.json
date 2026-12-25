@@ -27,6 +27,16 @@
       },
       "versions": [
         {
+          "version": "0.0.35.6",
+          "buildVersion": "598",
+          "date": "2026-12-25",
+          "localizedDescription": "SOLO PRUEBAS. Lo que pediste tras la 0.0.35.5: con la muñeca bajada, título y artista centrados abajo como en tu foto, animados ahí (#479); la portada ya no se encoge al pausar (#480); play/pausa cambia al tocar sin quedarse en blanco (#481). Lleva todo lo de la 0.0.35.5 (PR #482, b6ad989).",
+          "downloadURL": "https://github.com/Matias-AlM/reprise-source/releases/download/reloj-dev-b6ad989/reprise-0.0.35.6-reloj-dev-b6ad989.ipa",
+          "size": 23673857,
+          "sha256": "913b79f74f55e49a267510263d9c63113b69ca0d65a74ff7d1489225a9e460b5",
+          "minOSVersion": "26.1"
+        },
+        {
           "version": "0.0.35.5",
           "buildVersion": "593",
           "date": "2026-12-25",
