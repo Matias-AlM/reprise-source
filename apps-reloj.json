@@ -27,13 +27,13 @@
       },
       "versions": [
         {
-          "version": "0.0.35.2",
-          "buildVersion": "568",
+          "version": "0.0.35.3",
+          "buildVersion": "569",
           "date": "2026-12-25",
-          "localizedDescription": "SOLO PRUEBAS. Todo lo de la 0.0.35.1 (reloj vinculado con el hub) y además el reproductor propio del reloj: en Reproduciendo, botón de salida → «Apple Watch» y la música suena en el reloj con auriculares o altavoz Bluetooth, sin el iPhone. El detalle de álbum, playlist, «Tus me gusta» y mixes se lee del hub; las canciones de streaming aún no suenan en el reloj (PR #463 y #464, 4c929f5).",
-          "downloadURL": "https://github.com/Matias-AlM/reprise-source/releases/download/reloj-dev-4c929f5/reprise-0.0.35.2-reloj-dev-4c929f5.ipa",
-          "size": 23267040,
-          "sha256": "8e0c3031af481c224f230056c38696a97a901ef699034d61418e06a4c0ac338a",
+          "localizedDescription": "SOLO PRUEBAS. Todo lo de la 0.0.35.2 (reproductor propio del reloj) y además la complicación arreglada: el icono de Reprise se dibuja en vectorial y ya no sale como un círculo gris vacío en la esfera, a color y en las esferas tintadas. Quita la complicación de la esfera y vuelve a añadirla tras actualizar (PR #473, issue #471, 08e7d5c).",
+          "downloadURL": "https://github.com/Matias-AlM/reprise-source/releases/download/reloj-dev-08e7d5c/reprise-0.0.35.3-reloj-dev-08e7d5c.ipa",
+          "size": 23269022,
+          "sha256": "7fe2b025e684a8c44f0d8e6ae6a9e3b59a1834e41d7a710313a4774f7dcc5f74",
           "minOSVersion": "26.1"
         }
       ]
