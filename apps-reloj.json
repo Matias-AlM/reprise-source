@@ -27,6 +27,16 @@
       },
       "versions": [
         {
+          "version": "0.0.35.9",
+          "buildVersion": "606",
+          "date": "2026-12-25",
+          "localizedDescription": "Pruebas del reloj: abre como mando de lo que suena en el iPhone u otro dispositivo, y el reloj queda como destino en «Reproducir en…» (#490); al pasarle la música sigue donde iba (#489); la pista marcada cambia al tocarla (#491); el volumen ya no tapa los mandos (#488), va el doble de rápido y cambia el del iPhone (#494); sombra y degradado como Spotify (#492); cola del hub, ♥ y doble ▶ (#493).",
+          "downloadURL": "https://github.com/Matias-AlM/reprise-source/releases/download/reloj-dev-948aedc/reprise-0.0.35.9-reloj-dev-948aedc.ipa",
+          "size": 23960605,
+          "sha256": "f56ddb51a917e4c4598280235bd9036c546cc56add7e74e036f28fdbf2cdbbac",
+          "minOSVersion": "26.1"
+        },
+        {
           "version": "0.0.35.8",
           "buildVersion": "603",
           "date": "2026-12-25",
