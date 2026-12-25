@@ -27,6 +27,16 @@
       },
       "versions": [
         {
+          "version": "0.0.35.5",
+          "buildVersion": "593",
+          "date": "2026-12-25",
+          "localizedDescription": "SOLO PRUEBAS. Reproduciendo del reloj: portada a sangre sin banda negra que se desliza con la página (#465, #477), animaciones estilo Música también al bajar la muñeca (#478), la música sigue al salir de la app (#467), sin vibración al cambiar a una canción favorita (#468) y volumen con la Digital Crown (#472). Lleva también el reloj como dispositivo del hub (#476) y la complicación vectorial (#473). Necesita el hub 1.59 (PR #475, bbec94e).",
+          "downloadURL": "https://github.com/Matias-AlM/reprise-source/releases/download/reloj-dev-bbec94e/reprise-0.0.35.5-reloj-dev-bbec94e.ipa",
+          "size": 23652883,
+          "sha256": "88659e9137f20b90fcd1b935cd15a7895340fc03178359069f28f87951128203",
+          "minOSVersion": "26.1"
+        },
+        {
           "version": "0.0.35.4",
           "buildVersion": "588",
           "date": "2026-12-25",
