@@ -27,6 +27,16 @@
       },
       "versions": [
         {
+          "version": "0.0.35.8",
+          "buildVersion": "603",
+          "date": "2026-12-25",
+          "localizedDescription": "Pruebas del reloj: la corona cambia el volumen real del reloj con el control del sistema (#484); la pista marcada en el álbum sigue a la que suena (#485); título, artista y portada al saltar o al pasar la música del iPhone al reloj (#486).",
+          "downloadURL": "https://github.com/Matias-AlM/reprise-source/releases/download/reloj-dev-40b1be7/reprise-0.0.35.8-reloj-dev-40b1be7.ipa",
+          "size": 23746239,
+          "sha256": "b2a010941ad90b6947f651a3119b100497839071b830cf781396c731d2bfdca4",
+          "minOSVersion": "26.1"
+        },
+        {
           "version": "0.0.35.7",
           "buildVersion": "600",
           "date": "2026-12-25",
