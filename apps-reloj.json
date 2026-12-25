@@ -27,6 +27,16 @@
       },
       "versions": [
         {
+          "version": "0.0.35.7",
+          "buildVersion": "600",
+          "date": "2026-12-25",
+          "localizedDescription": "SOLO PRUEBAS. Las tres páginas del reloj pasan a deslizarse como en Spotify: la portada de Reproduciendo llega hasta abajo y a las esquinas y se mueve rígida con su página, sin franja negra al deslizar (#477). Lleva todo lo de la 0.0.35.6 (PR #483, f53c1d6).",
+          "downloadURL": "https://github.com/Matias-AlM/reprise-source/releases/download/reloj-dev-f53c1d6/reprise-0.0.35.7-reloj-dev-f53c1d6.ipa",
+          "size": 23695105,
+          "sha256": "a92b3ca0fc0eb4bfc2d893b90fbc6d6fc6c42191b67537cb88de8509da7ff505",
+          "minOSVersion": "26.1"
+        },
+        {
           "version": "0.0.35.6",
           "buildVersion": "598",
           "date": "2026-12-25",
