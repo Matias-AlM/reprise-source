@@ -27,13 +27,13 @@
       },
       "versions": [
         {
-          "version": "0.0.34.3",
-          "buildVersion": "544",
+          "version": "0.0.35.1",
+          "buildVersion": "567",
           "date": "2026-12-25",
-          "localizedDescription": "SOLO PRUEBAS. Todo lo de la 0.0.34.2 (app del reloj rehecha al estilo de Spotify: páginas Inicio | Reproduciendo | Biblioteca, portada a pantalla completa, Connect, cola, colecciones, búsqueda y menú) y además la complicación con el icono de la app, como la de Spotify (PR #459, 2669308). Basada en la 0.0.33.",
-          "downloadURL": "https://github.com/Matias-AlM/reprise-source/releases/download/reloj-dev-2669308/reprise-0.0.34.3-reloj-dev-2669308.ipa",
-          "size": 22500130,
-          "sha256": "b4838c3924ea9a1bc46ec2e64430eb3cae62a8cc7fe480bd1f11cb5ca3b7049a",
+          "localizedDescription": "SOLO PRUEBAS. Todo lo de la 0.0.35 y además vincular el reloj con el hub: en el iPhone, Ajustes → Navidrome Connect → «Vincular un reloj» (escribe el código que enseña el reloj, lista y revoca relojes); en el reloj, Biblioteca → Hub (código grande, token propio guardado en el reloj, desvincular) e Inicio leído del hub directamente (PR #461 y #462, 4398dd1).",
+          "downloadURL": "https://github.com/Matias-AlM/reprise-source/releases/download/reloj-dev-4398dd1/reprise-0.0.35.1-reloj-dev-4398dd1.ipa",
+          "size": 22843804,
+          "sha256": "83c21e8fe5b50564c0bf6f240094a151f5e3e1407c0ae6b4faf5994405bf1b40",
           "minOSVersion": "26.1"
         }
       ]
