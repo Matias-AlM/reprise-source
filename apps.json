@@ -27,6 +27,16 @@
       },
       "versions": [
         {
+          "version": "0.0.35",
+          "buildVersion": "566",
+          "date": "2026-12-25",
+          "localizedDescription": "Novedades\n• Reprise en el Apple Watch (solo en la IPA «con reloj»): mando de lo que suena, ♥, «A continuación», «Reproducir en…» y tu biblioteca (Inicio, Biblioteca, colecciones con miniaturas, búsqueda y menú).\n• La interfaz del reloj sigue el estilo de Spotify: páginas horizontales y portada a pantalla completa.\n• La complicación del reloj enseña el icono de la app y da acceso directo a Reprise desde la esfera y el Smart Stack.\n• Playlists busca también mixes, décadas y colecciones del hub.\n\nArreglos\n• La app del reloj ya no se cierra al abrirse en watchOS 27.\n• La ficha de un mix ya no lleva la franja con desenfoque en la barra inferior.\n• La ficha de álbum ya no se recrea al volver a medias ni al tocar otro álbum.\n• Las portadas de lo reciente en Inicio (hub) se muestran bien.\n\nLo que sigue en camino\n• Descargas offline y reloj autónomo (sin el iPhone cerca).\n• Paridad de gestos (#426).",
+          "downloadURL": "https://github.com/Matias-AlM/reprise-source/releases/download/v0.0.35/minidisc-0.0.35.ipa",
+          "size": 20307744,
+          "sha256": "ce43c701501a30b8c767f40955b6f3e8309f47b12571bb0c9be7aeb31ab91c7e",
+          "minOSVersion": "26.1"
+        },
+        {
           "version": "0.0.33",
           "buildVersion": "538",
           "date": "2026-12-24",
