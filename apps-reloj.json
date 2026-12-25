@@ -1,0 +1,43 @@
+{
+  "name": "Reprise (con reloj, pruebas)",
+  "identifier": "com.matiasalm.reprise.source.reloj",
+  "subtitle": "Solo pruebas: Reprise con app de Apple Watch",
+  "description": "Fuente de PRUEBAS de Reprise con la app de Apple Watch (PR #449). Para volver a la versión normal, quita esta fuente e instala la IPA de la fuente principal.",
+  "tintColor": "#F35E1E",
+  "iconURL": "https://matias-alm.github.io/reprise-source/icon.png",
+  "website": "https://matias-alm.github.io/reprise-source/",
+  "apps": [
+    {
+      "name": "Reprise",
+      "bundleIdentifier": "com.matiasalm.reprise",
+      "developerName": "Matías",
+      "subtitle": "Versión de pruebas con app de reloj",
+      "localizedDescription": "Reproductor de música para tu servidor Navidrome, con control remoto entre dispositivos a través del hub.",
+      "iconURL": "https://matias-alm.github.io/reprise-source/icon.png",
+      "tintColor": "#F35E1E",
+      "category": "entertainment",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Reprise needs to access your camera to take pictures for playlist artworks",
+          "NSLocalNetworkUsageDescription": "Reprise needs access to your local network to connect to your Navidrome or Subsonic server and to find Google Cast speakers and TVs.",
+          "NSPhotoLibraryUsageDescription": "Reprise needs to access your library to upload pictures for playlists",
+          "NSSiriUsageDescription": "Allow Siri to search your Reprise library and control music playback."
+        }
+      },
+      "versions": [
+        {
+          "version": "0.0.34",
+          "buildVersion": "540",
+          "date": "2026-12-25",
+          "localizedDescription": "SOLO PRUEBAS. Reprise con app de Apple Watch (PR #449, commit 057a03c): mando del reloj con «Reproduciendo ahora», controles y volumen. Basada en la 0.0.33.",
+          "downloadURL": "https://github.com/Matias-AlM/reprise-source/releases/download/reloj-dev-057a03c/reprise-0.0.34-reloj-dev-057a03c.ipa",
+          "size": 21726015,
+          "sha256": "eded654d758f4247174a64e7555b3ab2837236479336b8acf83033f2236d4097",
+          "minOSVersion": "26.1"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
