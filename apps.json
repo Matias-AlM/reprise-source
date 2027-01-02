@@ -29,6 +29,16 @@
       },
       "versions": [
         {
+          "version": "0.0.59",
+          "buildVersion": "924",
+          "date": "2027-01-02",
+          "localizedDescription": "La Jam funciona desde cualquier red, y desde otra cuenta del hub puedes pedir unirte sin QR.\n\nNovedades\n• Jam de otras cuentas: salen en «Jam», en el selector de dispositivos, con «Pedir unirse». Puedes cancelar la solicitud y, cuando te aceptan, entrar y salir.\n• Como anfitrión, las solicitudes salen encima de la app y en la sección Jam, con Aceptar y Rechazar. Con la app en segundo plano llega una notificación con los dos botones (iOS pide permiso al empezar la primera Jam visible). Con la app cerrada o suspendida no llega.\n• «Visible para los usuarios del hub»: encendido por defecto; apágalo si no quieres que otras cuentas vean tu Jam.\n\nArreglos\n• Jam desde fuera de casa: ya no hay que activar ningún ajuste; «También fuera de casa» desaparece.\n\nNecesita el hub con protocolo 1.102.\n\nEnglish\nJam works from any network, and other accounts on the hub can ask to join without a QR code.\n\n• New: other accounts' Jams appear under \"Jam\" in the device picker with \"Ask to join\"; cancel the request, or come and go once accepted.\n• New: hosts get join requests on top of the app and in the Jam section, with Accept and Decline, plus a notification while the app is in the background (not when closed or suspended).\n• New: \"Visible to hub users\", on by default.\n• Fixes: joining from away from home no longer needs a setting; \"Also away from home\" is gone.\n• Requires a hub with protocol 1.102.",
+          "downloadURL": "https://github.com/Matias-AlM/reprise-source/releases/download/v0.0.59/minidisc-0.0.59.ipa",
+          "size": 26395299,
+          "sha256": "821a47bfb4ee99e978bb7e9290727026a0cff542b8c9bc8ec963bab663de84ec",
+          "minOSVersion": "26.1"
+        },
+        {
           "version": "0.0.58",
           "buildVersion": "921",
           "date": "2027-01-02",
