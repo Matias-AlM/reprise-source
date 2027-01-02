@@ -29,6 +29,16 @@
       },
       "versions": [
         {
+          "version": "0.0.60",
+          "buildVersion": "937",
+          "date": "2027-01-02",
+          "localizedDescription": "Pon tu foto y tu nombre, y busca con una barra nueva.\n\nNovedades\n• Foto de perfil: la ven las demás cuentas del hub en el iPhone, la web y el escritorio, por ejemplo en los dispositivos y en la Jam.\n• Nombre visible: el que ven las demás cuentas en lugar de tu usuario. Con el usuario se sigue entrando.\n• Tarjeta de perfil arriba de Ajustes, para poner, cambiar o quitar la foto y editar el nombre.\n\nArreglos\n• Buscar (iPhone): al pulsar ✕ ya no aparecen las pestañas juntas. Con una búsqueda hecha, baja el teclado y deja el texto y los resultados; con la caja vacía, vuelve a Inicio.\n• En los resultados de Buscar, el minirreproductor queda encima del campo.\n\nNecesita el hub con protocolo 1.104.\n\nEnglish\nAdd your photo and name, and search with a new bar.\n\n• New: profile photo, seen by the other accounts on the hub on iPhone, web and desktop, for example in devices and in Jam.\n• New: display name, shown to other accounts instead of your username. You still sign in with your username.\n• New: profile card at the top of Settings to set, change or remove the photo and edit the name.\n• Fixes: tapping ✕ in Search (iPhone) no longer shows the tabs squeezed together. With a search, it lowers the keyboard and keeps the text and results; with an empty field, it goes back to Home.\n• Fixes: in Search results, the mini player sits above the field.\n• Requires a hub with protocol 1.104.",
+          "downloadURL": "https://github.com/Matias-AlM/reprise-source/releases/download/v0.0.60/minidisc-0.0.60.ipa",
+          "size": 26493743,
+          "sha256": "7f26a849bc3e71f85252087525001ec8bcf8dc20db7a6be3e6687a75b537a326",
+          "minOSVersion": "26.1"
+        },
+        {
           "version": "0.0.59",
           "buildVersion": "924",
           "date": "2027-01-02",
